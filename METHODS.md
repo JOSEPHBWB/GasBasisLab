@@ -16,3 +16,14 @@ Input CSVs are manual transcriptions migrated from the first edition. URLs ident
 
 ## Diagnostic
 Flag absolute differences of at least USD 0.05/MMBtu before rounding. Six quarters have three reported observations. Five of those six pass. Five more include chart readings, so their apparent agreement is tentative. Q3 2026 is particularly close to the cutoff. In Q1 2024 the reported values 2.50, 1.34 and 1.31 average 1.7167. Weighting by calendar days gives 1.725, still below 1.8458. Calendar weighting alone cannot reconcile the gap. Index definitions, quote calendars and currency conversion timing require matched underlying quotes. Do not substitute the GECF series for 5A.
+
+## DuckDB reproduction
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 reproduce_sql.py
+```
+
+`sql/validate_inputs.sql` checks month/quarter coverage, duplicate keys and numeric inputs. `sql/reconstruct_basis.sql` aggregates the monthly EIA prices, joins the quarterly Peyto data, converts CAD/GJ to USD/MMBtu, and uses prior-year windows to split spot-basis changes into AECO and Henry Hub contributions.
+
+The Python wrapper verifies the input hashes and compares all 33 monthly rows and 22 quarterly spreads against the original reproduction in a temporary directory. It writes `results/sql_monthly.csv`, `results/sql_quarterly.csv` and `results/sql_spot_yoy.csv`. Chart estimates remain excluded from pricing; the 2027 outlook and original reports are unchanged. The SQL pipeline uses the existing transcribed CSVs, not automated document scraping.
