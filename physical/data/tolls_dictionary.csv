@@ -1,0 +1,13 @@
+Column,Description of Column Name
+Date,Date of toll
+Corporate Entity,Legal entity that owns and/or operates pipeline
+Pipeline Name,Name of pipeline system determined by corporate entity
+Path,The pipeline path that the toll applies to
+Service,Type of toll (e.g. committed or uncommitted). Not applicable for all pipelines. 
+Product,Type of product shipped on the pipeline
+Toll,Toll charged
+Unit,"The units the toll is in, as outlined in the tariff or toll order, and as reported by the Corporate Entity"
+Tariff Number,"The number of the CER tariff in which the toll in specified, if applicable"
+Replaces Tariff Number,"The number of the CER tariff which this toll replaces, if applicable"
+REGDOCS Folder,URL link to REGDOCS folder
+REGDOCS Download Link,URL link to REGDOCS download file

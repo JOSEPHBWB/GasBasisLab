@@ -1,29 +1,72 @@
 # GasBasisLab
 
-Western Canadian natural gas pricing · 2024 Q1 to 2026 Q3
+Western Canadian natural gas: regional basis, pipeline transportation, storage and LNG exports.
 
-[Quarterly brief](GasBasisLab-v2.md) · [Frozen 2027 outlook](https://github.com/JOSEPHBWB/GasBasisLab/blob/0f37febe9d2c7b5746921bae9ac3db13f3ea1f4a/Trading_Outlook.md) · [Data and methods](METHODS.md)
+[Physical market report](physical/REPORT.md) · [HTML edition](physical/outputs/GasBasisLab_Report.html) · [Data and methods](physical/METHODS.md) · [Frozen 2027 outlook](Trading_Outlook.md)
 
-## How far did the AECO discount recover?
+## Results at a glance
 
-Both measures narrowed year over year in Q2 and Q3 2026 but remained wider than in 2024. From Q2 to Q3 the spot discount narrowed by just US$0.015/MMBtu while the settlement discount widened by US$0.039/MMBtu. The evidence does not establish a sustained recovery or an LNG Canada effect.
+| Market | Finding |
+|---|---|
+| **Regional basis** | AECO 5A–Henry Hub narrowed from −US$2.57/MMBtu in Q3 2025 to −US$1.76 in Q3 2026. It remained wider than Q3 2024. |
+| **Space** | September 2026 NGTL East Gate averaged 96.6% of reported capacity vs 78.3% at West Gate. Different corridors had different headroom. |
+| **Transport economics** | The June 2026 NGTL Group 1 average delivery-demand rate of C$6.58/GJ/month implies C$0.219/GJ at full booked-capacity utilization and C$0.439 at 50%, before other transport costs. |
+| **Time** | 2026 April–October net storage refill was 210.8 Bcf, vs 258.6 Bcf in 2025. October 2026 storage was still 89.0 Bcf above seasonal normal. |
+| **Fundamentals** | Q3 2026 Kitimat LNG exports increased 0.74 Bcf/d year over year, while western three-province marketable production increased 1.26 Bcf/d. |
 
-## AECO minus Henry Hub · US$/MMBtu
+## Regional pricing
 
-Spot pairs AECO 5A with EIA Henry Hub spot. Settlement pairs AECO 7A with NYMEX last day. Negative values indicate a Canadian discount.
+![Alberta reference price and exact AECO quarterly basis](physical/outputs/01_basis.png)
 
-Run `python3 reproduce.py` then `python3 check.py` with Python 3.10+. Source URLs appear in the input CSVs. Ten chart estimates are isolated from the spread calculations. The Q1 2024 cross-source discrepancy remains open.
+Monthly Alberta reference prices and Henry Hub, January 2017–October 2026. The Alberta royalty reference is a separate price proxy; quarterly AECO 5A and 7A observations are preserved in their original form.
 
-|Quarter|5A|HH spot|Spot basis|7A|NYMEX LD|Settlement basis|
-|---|---:|---:|---:|---:|---:|---:|
-|2024 Q1|1.846|2.130|-0.284|1.517|2.410|-0.893|
-|2024 Q2|0.864|2.087|-1.223|1.049|2.040|-0.991|
-|2024 Q3|0.503|2.113|-1.611|0.596|2.090|-1.494|
-|2024 Q4|1.056|2.443|-1.388|1.041|2.790|-1.749|
-|2025 Q1|1.507|4.147|-2.639|1.412|3.650|-2.238|
-|2025 Q2|1.220|3.187|-1.967|1.494|3.440|-1.946|
-|2025 Q3|0.460|3.027|-2.567|0.720|3.070|-2.350|
-|2025 Q4|1.596|3.747|-2.151|1.679|3.550|-1.871|
-|2026 Q1|1.462|4.793|-3.331|1.816|5.040|-3.224|
-|2026 Q2|1.182|2.953|-1.772|1.090|2.900|-1.810|
-|2026 Q3|1.116|2.873|-1.757|1.101|2.950|-1.849|
+## Space — pipeline capacity
+
+![NGTL capacity and throughput](physical/outputs/02_pipeline_capacity.png)
+
+| September 2026 | Flow (Bcf/d) | Reported capacity (Bcf/d) | Utilization |
+|---|---:|---:|---:|
+| NGTL East Gate | 4.89 | 5.06 | 96.6% |
+| NGTL West Gate | 2.45 | 3.13 | 78.3% |
+| Alliance Border | 1.52 | 1.56 | 97.5% |
+| Foothills Kingsgate | 2.34 | 3.05 | 76.6% |
+
+[27,482 daily key-point observations](physical/data/flow_daily.csv.gz) · [Monthly flow and capacity](physical/outputs/pipeline_monthly.csv) · [Pipeline cost screen](physical/outputs/transport_cost_screen.csv)
+
+## Time — storage and seasonal demand
+
+![Western storage levels and anomalies](physical/outputs/03_storage.png)
+
+January 2021–October 2026: storage anomalies were negatively associated with Alberta local reference prices (r = −0.87), but barely associated with the Alberta reference–Henry Hub differential (r = −0.04). Monthly changes show the same contrast: −0.45 vs +0.07.
+
+## Fundamentals — LNG Canada and supply growth
+
+![Western gas production, consumer deliveries and Kitimat LNG exports](physical/outputs/04_lng_and_balances.png)
+
+| Q3 | 2025 | 2026 |
+|---|---:|---:|
+| Marketable production (Bcf/d) | 18.83 | 20.08 |
+| Kitimat LNG shipments (Bcf/d gas equivalent) | 0.49 | 1.23 |
+| September storage (Bcf) | 742.46 | 724.54 |
+| September storage anomaly (Bcf) | +140.62 | +102.74 |
+| AECO 5A–Henry Hub (USD/MMBtu) | −2.57 | −1.76 |
+
+Geography: Alberta, British Columbia and Saskatchewan for production and storage. Kitimat shipments are export volumes, not terminal feedgas. LNG ramp-up coincided with a narrower basis, alongside production growth and persistent excess inventories.
+
+## Forward outlook
+
+On December 23, 2026, the frozen note registered a Q2 2027 AECO 5A view of C$1.55/GJ against a December 9 Alberta forward benchmark of C$1.897/GJ. [Original forecast and review triggers](Trading_Outlook.md).
+
+## Reproduce
+
+```bash
+python -m pip install -r requirements.txt
+python reproduce.py
+python check.py
+python reproduce_sql.py
+python physical/analyze.py
+python -m unittest discover -s physical -p 'test_*.py'
+python physical/build_report.py     # optional HTML; requires Pandoc
+```
+
+[Price research archive](GasBasisLab-v2.md) · [Legacy price methodology](METHODS.md) · [Physical inputs](physical/data/) · [Outputs](physical/outputs/) · [Analysis code](physical/analyze.py)

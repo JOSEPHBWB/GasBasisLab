@@ -1,0 +1,94 @@
+{
+  "snapshot": "2027-01-01",
+  "flow_source_rows": 27482,
+  "valid_daily_rows": 27482,
+  "pipeline_points": 7,
+  "complete_monthly_pipeline_records": 903,
+  "dates": {
+    "physical_first": "2016-01",
+    "physical_last": "2026-10",
+    "paired_reference_first": "2017-01",
+    "paired_reference_last": "2026-10",
+    "pipeline_first": "2016-01-01",
+    "pipeline_last": "2026-09-30",
+    "first_reported_kitimat_export": "2025-06"
+  },
+  "paired_reference_months": 118,
+  "overlap_reference_vs_exact_5a": {
+    "n": 11,
+    "mae_usd_mmbtu": 0.15508615605890708,
+    "bias_usd_mmbtu": -0.1268231199118526,
+    "r": 0.9591341082416661
+  },
+  "storage_level_correlation_with_reference_basis": {
+    "n": 70,
+    "r": -0.03770574127968218
+  },
+  "storage_level_correlation_with_local_reference_cad_gj": {
+    "n": 70,
+    "r": -0.8660060421770934
+  },
+  "storage_change_correlation_with_reference_basis_change": {
+    "n": 69,
+    "r": 0.06891285113288818
+  },
+  "storage_change_correlation_with_local_reference_change": {
+    "n": 69,
+    "r": -0.44925267080415227
+  },
+  "liquefied_exports_and_production": {
+    "q3_2026_vs_q3_2025": {
+      "production_bcfd": 1.258888794476018,
+      "domestic_deliveries_bcfd": 0.10050822847486796,
+      "exports_bcfd": 0.3178873907804398,
+      "net_storage_change_bcf": 7.493913536966943,
+      "sept_storage_bcf": -17.91883846781684,
+      "sept_storage_anomaly_bcf": -37.87902570701601,
+      "kitimat_exports_bcfd": 0.7367555775000001,
+      "reference_hh_basis": 0.5821038280494331,
+      "reference_cad_gj": 0.5800000000000001
+    },
+    "exact_5a_change": 0.6564227687065614,
+    "exact_hh_change": -0.15333333333333332,
+    "exact_spot_basis_change": 0.8097561020398947,
+    "exact_settlement_basis_change": 0.5008321122411845
+  },
+  "latest": {
+    "month": "2026-10",
+    "storage_bcf": 731.1807313265399,
+    "storage_anomaly_bcf": 88.9534628023033,
+    "kitimat_export_bcfd": 1.482639290967742
+  },
+  "toll_screen": [
+    {
+      "month": "2026-06",
+      "port": "Kingsgate",
+      "alberta_reference_cad_gj": 1.37,
+      "border_export_unit_value_cad_gj": 1.85,
+      "gross_unmatched_price_difference_cad_gj": 0.48,
+      "ngtl_average_group1_monthly_demand_toll": 6.58,
+      "assumed_booked_capacity_utilization": 1.0,
+      "effective_ngtl_delivery_charge_cad_gj": 0.21933333333333332
+    },
+    {
+      "month": "2026-06",
+      "port": "Kingsgate",
+      "alberta_reference_cad_gj": 1.37,
+      "border_export_unit_value_cad_gj": 1.85,
+      "gross_unmatched_price_difference_cad_gj": 0.48,
+      "ngtl_average_group1_monthly_demand_toll": 6.58,
+      "assumed_booked_capacity_utilization": 0.75,
+      "effective_ngtl_delivery_charge_cad_gj": 0.29244444444444445
+    },
+    {
+      "month": "2026-06",
+      "port": "Kingsgate",
+      "alberta_reference_cad_gj": 1.37,
+      "border_export_unit_value_cad_gj": 1.85,
+      "gross_unmatched_price_difference_cad_gj": 0.48,
+      "ngtl_average_group1_monthly_demand_toll": 6.58,
+      "assumed_booked_capacity_utilization": 0.5,
+      "effective_ngtl_delivery_charge_cad_gj": 0.43866666666666665
+    }
+  ]
+}

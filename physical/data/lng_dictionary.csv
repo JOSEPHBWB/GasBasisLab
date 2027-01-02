@@ -1,0 +1,25 @@
+Period,07/01/2009 to most recently available
+Year,2009 to most recently available
+Month,"January, February, March, April, May, June, July, August, September, October, November, December"
+Flow,"Exports, Imports"
+Term,"Short Term, Long Term"
+Country of Origin,"Exports - Canada ; Imports - Angola, Egypt, Equatorial Guinea, Netherlands, Norway, Peru, Qatar, Spain, Trinidad and Tobago, United States
+"
+Country of Destination,"Exports - United States, China ; Imports - Canada"
+Company,Company exporting / importing liquefied natural gas 
+Licence or Order,Licence or Order number from Canada Energy Regulator under which the company is exporting / importing liquefied natural gas 
+Mode of Transportation,"Marine, Pipeline, Truck"
+Terminal,"Alcan, Armstrong, Blaine, Brunswick, Canaport, Champlain, Coutts, Highgate Springs, Huntingdon, jackman, Kingsgate, Napierville, North Portal, Philipsburg, Port of Estevan, Portal, North Dakota, Sarnia, St Stephen, ST. JOHN, Vancouver, Vanterm, Venterm, Total"
+Terminal,"Canaport, NB; Brunswick; St Stephen; Coutts, AB; Sarnia, ON; Highgate Springs, VT; Armstrong, QC; Napierville, QC; Philipsburg, QC; Champlain, NY; North Portal, SK; Blaine, WA; Port of Estevan, SK; Huntingdon, BC; Portal, North Dakota, SK; Vanterm, BC; Vancouver, BC; ST. JOHN, NB; Venterm, BC; Kingsgate, BC; Alcan, AK; jackman, ME"
+Vessel,Name of vessel that carries liquefied natural gas 
+Volume (10^3 m3),Volume of liquefied natural gas exports / imports in thousand cubic metres
+Volume (MCF),Volume of liquefied natural gas exports / imports in thousand cubic feet
+Value (CN$),Value of liquefied natural gas exports / imports in Canadian dollars
+Value (US$),Value of liquefied natural gas exports / imports in US dollars
+Price (CN$/GJ),Average price of liquefied natural gas exports / imports in Canadian dollars per gigajoule
+Price (US$/MMBTU),Average price of liquefied natural gas exports / imports in US dollars per MMBTU
+Confidential,Confidentiality rules have been applied to this report.  Some data is considered confidential and cannot be released.
+m3,Cubic metres
+MCF,Thousand cubic feet
+GJ,Gigajoule
+MMBTU,Million British thermal units

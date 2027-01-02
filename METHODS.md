@@ -1,10 +1,12 @@
 # Reproduction guide
+
+For pipeline, storage and LNG analysis see [physical market methodology](physical/METHODS.md).
 Run from this directory with Python 3.10+ using the standard library. Leave assertions enabled.
 
     python3 reproduce.py
     python3 check.py
 
-The first command builds results/quarterly.csv, results/monthly.csv, README.md and the dated English brief. The second checks the frozen input manifest and 22 historical spreads and writes results/diagnostic_only.csv. Run both before using the brief. Narrative applies only to this snapshot.
+The first command builds results/quarterly.csv, results/monthly.csv, results/legacy_readme.md and the dated English brief. The second checks the frozen input manifest and 22 historical spreads and writes results/diagnostic_only.csv. Run both before using the brief. Narrative applies only to this snapshot.
 
 ## Provenance
 Input CSVs are manual transcriptions migrated from the first edition. URLs identify the original publications. The scripts reproduce calculations offline. File checksums detect later changes but cannot detect an initial transcription error. No automated PDF retrieval is implied.

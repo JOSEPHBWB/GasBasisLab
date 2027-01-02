@@ -1,0 +1,73 @@
+{
+  "snapshot": "2027-01-01 local retrieval",
+  "date_ceiling": "2026-10",
+  "sources": {
+    "statcan.zip": {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/25100086-eng.zip",
+      "original_sha256": "678b63311d01ac2ea6b0fae14976c38015b65a13b6b30c5464019921cc85a115"
+    },
+    "ab_ref.html": {
+      "url": "https://www.alberta.ca/alberta-natural-gas-reference-price",
+      "original_sha256": "25decb514ccb4301e32aeb9b19e490583dde38f47c9955908076c647f3fe22e4"
+    },
+    "hh.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MHHNGSP",
+      "original_sha256": "34cdab79ba94379851333e695d783bc786fdc6fc166651ca7af3f12ade902bea"
+    },
+    "fx.csv": {
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/csv?start_date=2006-01-01&end_date=2026-12-31",
+      "original_sha256": "0964af4ede98b2e66b946adba75fac0877f7e97aca9849109b75ec67769f0b20"
+    },
+    "ngtl.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/ngtl-throughput-and-capacity.csv",
+      "original_sha256": "ade7644efccdf9e8e994a96ba33b5e51970edad27951c72118bbe72bbe7df815"
+    },
+    "foothills.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/foothills-throughput-and-capacity.csv",
+      "original_sha256": "492a69b2c2729184c1a9958d27fc6df17754058956d8884d7daf8ce6a79e1dff"
+    },
+    "alliance.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/alliance-throughput-and-capacity.csv",
+      "original_sha256": "1655814fca7794a66d56c761433aa923e7836b2db506d7f267d9131c405768b1"
+    },
+    "westcoast.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/westcoast-throughput-and-capacity.csv",
+      "original_sha256": "2955ca834257224dc23628335ba3055221428732f72707f2fd12bec1879977dc"
+    },
+    "flow_dictionary.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/natural-gas-data-dictionary.csv",
+      "original_sha256": "766c17ceb54344c81dd97ebbab653fea12bb701bae16a0bb5a9f89018ff498ff"
+    },
+    "gas_exports.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/imports-exports/natural-gas-exports-monthly.csv",
+      "original_sha256": "355e73ec6edc36f9017b2a8a661d1292fd9b5d8f7757dcac2f35ebcb07ed0187"
+    },
+    "lng_exports.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/imports-exports/liquefied-natural-gas-exports-monthly.csv",
+      "original_sha256": "245ed3533b7970e9c58fd8bde5bf971968996f4465a31f0dd5371052ca19c028"
+    },
+    "lng_dictionary.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/imports-exports/liquefied-natural-gas-exports-and-imports-data-dictionary.csv",
+      "original_sha256": "c78c8f78bf55a44e4d50728188823da72eb50cac6d91a4e39a1f3b6224bfe529"
+    },
+    "ngtl-tolls.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/tolls/ngtl-tolls.csv",
+      "original_sha256": "6ae39b5dd29e198138990b8f2fbdca6ece79c625f7787026e44d99a199064eb7"
+    },
+    "tolls_dictionary.csv": {
+      "url": "https://www.cer-rec.gc.ca/open/tolls/tolls-data-dictionary.csv",
+      "original_sha256": "7928f63673c08bc8b3d65847a2ec139b39419d5b4692d9c73a091c93f809d5aa"
+    }
+  },
+  "prepared_inputs": {
+    "border_exports.csv": "875147ee64e0b27712735be1fadbbf1f89f9873008b9473655e4e4586bb5e887",
+    "flow_daily.csv.gz": "89c8ffdfde0331e77c81110161e1c568e658dc8256c1f5019126e17510956d00",
+    "flow_dictionary.csv": "766c17ceb54344c81dd97ebbab653fea12bb701bae16a0bb5a9f89018ff498ff",
+    "lng_dictionary.csv": "c78c8f78bf55a44e4d50728188823da72eb50cac6d91a4e39a1f3b6224bfe529",
+    "lng_exports.csv": "110c17aac50e0247ff08c517969301b9756b9abf4c3b4451c62a320e182ed402",
+    "monthly_prices.csv": "a3ea5dc824346675361034cde3696a4746f7f3a20ec8220b46fef53c622d93df",
+    "ngtl_group1_toll.csv": "07675c3b9e19283b48a81ff05a96f0c40cb39570e526121ee61b59ac26827d82",
+    "statcan_provinces.csv.gz": "21670e06850346e462291e8b6b4a4e16d927d45a345358c67b773e6490d315de",
+    "tolls_dictionary.csv": "7928f63673c08bc8b3d65847a2ec139b39419d5b4692d9c73a091c93f809d5aa"
+  }
+}
